@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo preview</title>
+  <style>
+    :root { --paper: #f3eee4; --ink: #241c16; --line: #d2c8b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Georgia, "Times New Roman", serif; }
+    main { width: min(980px, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0 3rem; }
+    h1 { font-size: 1.8rem; margin: 0 0 0.4rem; }
+    p, figcaption { font-family: "Segoe UI", sans-serif; }
+    p { max-width: 62ch; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    figure { margin: 0; background: #fffdf8; border: 1px solid var(--line); padding: 0.6rem; }
+    figure img { width: 100%; height: auto; display: block; }
+    figcaption { margin-top: 0.4rem; font-size: 0.92rem; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Variations of the arc</h1>
+    <p>Same cream lowercase a and one copper path on navy. The portal header is unchanged.</p>
+    <div class="grid">
+      <figure>
+        <img src="images/arc-electron.jpg" alt="Cream lowercase a with a copper arc ending in a dot">
+        <figcaption>1. Electron. One dot at the end of the path.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/arc-shelter.jpg" alt="Cream lowercase a with a thicker copper arc">
+        <figcaption>2. Shelter. A heavier arc, closer to the letter.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/arc-horizon.jpg" alt="Cream lowercase a above a low copper arc">
+        <figcaption>3. Horizon. The arc sits under the letter.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/arc-geometric.jpg" alt="Simple geometric lowercase a with a copper arc">
+        <figcaption>4. Geometric. A plain single-story a.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/arc-mirror.jpg" alt="Cream lowercase a with the copper arc on the right">
+        <figcaption>5. Mirror. The arc sweeps the right side.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/arc-hairline.jpg" alt="Smaller cream lowercase a with a thin copper arc">
+        <figcaption>6. Quieter. Smaller letter, thinner arc, more space.</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

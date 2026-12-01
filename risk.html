@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Risk | ATOM Consulting Services</title>
+  <meta name="description" content="The risk management process at ATOM Consulting Services, including assessment, mitigation, registers, and disaster recovery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,560;8..60,680&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">a</span>
+        <span class="brand-text">
+          <strong>ATOM Consulting Services</strong>
+        </span>
+      </a>
+    </header>
+    <div class="layout">
+      <nav class="site-nav" aria-label="All pages">
+        <p class="nav-label">All pages</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a href="risk.html" aria-current="page">Risk</a></li>
+          <li><a href="decisions.html">Decisions</a></li>
+          <li><a href="laws.html">Laws</a></li>
+          <li><a href="ethics.html">Ethics</a></li>
+          <li><a href="references.html">References</a></li>
+        </ul>
+      </nav>
+      <main id="content">
+        <p class="kicker">How we look at risk</p>
+        <h1>The risk management process</h1>
+        <p>Risk management is a process we repeat. We agree on what matters, look at what could harm it, choose a response, and check later whether that response still holds. NIST describes risk as a measure of how far you are threatened by something that might happen, based on the damage if it does and the chance that it will (National Institute of Standards and Technology, 2012). The <a href="leadership.html">leadership page</a> sets risk next to governance, compliance, and planning. This page is the process.</p>
+        <h2>The words we use</h2>
+        <p>Assessment produces the rating. We name the assets, the threats, and the weak spots, then estimate likelihood and impact so the items can be compared. The result goes to the people who can accept the risk, reduce it, transfer it, or avoid it (National Institute of Standards and Technology, 2012). Mitigation is one response. It lowers the chance or the damage by adding a control, changing a process, or removing an exposure. Insurance transfers some of the money harm. Stopping a service avoids the risk. Accepting a risk needs a named owner.</p>
+        <p>The risk register is the list we keep: the risk, the rating, the owner, the response, and the date we will look again. Disaster recovery is separate. It is how systems and information are restored after normal operations are already down. NIST treats a disaster recovery plan as the plan for restoring a system, an application, or a facility after an emergency, and it expects that plan to be tested (National Institute of Standards and Technology, 2010).</p>
+        <h2>One register, five risks</h2>
+        <p>This register is for one production web server the business relies on. Each row is the short version: what is wrong, who owns it, and what we do next.</p>
+        <ol class="register">
+          <li>
+            <p class="rank">90</p>
+            <div>
+              <h3>Unsupported operating system</h3>
+              <p>This system no longer gets security updates.</p>
+              <p class="do">Replace the server. Until then, limit who can reach it.</p>
+              <p class="meta">Technology · Infrastructure Manager · 9 × 10</p>
+            </div>
+          </li>
+          <li>
+            <p class="rank">81</p>
+            <div>
+              <h3>No scanning or patching</h3>
+              <p>Nobody scans this server, and known fixes are not applied.</p>
+              <p class="do">Start scanning this week. Patch what still can be patched.</p>
+              <p class="meta">Technology · IT Operations Manager · 9 × 9</p>
+            </div>
+          </li>
+          <li>
+            <p class="rank">80</p>
+            <div>
+              <h3>Business data on the website</h3>
+              <p>Anyone who can reach the site may reach the data behind it.</p>
+              <p class="do">List the data, then close any access the site does not need.</p>
+              <p class="meta">Data · Business Application Owner · 8 × 10</p>
+            </div>
+          </li>
+          <li>
+            <p class="rank">72</p>
+            <div>
+              <h3>Undetected compromise</h3>
+              <p>Nothing is watching, so a break-in could go unseen.</p>
+              <p class="do">Copy the logs somewhere else, and alert on a new admin account.</p>
+              <p class="meta">Technology · Security Operations Lead · 8 × 9</p>
+            </div>
+          </li>
+          <li>
+            <p class="rank">70</p>
+            <div>
+              <h3>Outage or ransomware</h3>
+              <p>If this one server stops, the work on it stops.</p>
+              <p class="do">Keep a backup the server cannot change, and test one restore.</p>
+              <p class="meta">Asset · Business Continuity Manager · 7 × 10</p>
+            </div>
+          </li>
+        </ol>
+        <p>The register is only useful if someone owns each row and the review date is kept. A recovery plan still has to be tested (National Institute of Standards and Technology, 2010).</p>
+      </main>
+    </div>
+    <footer class="site-footer">
+      <p class="footer-label">All pages</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="risk.html" aria-current="page">Risk</a></li>
+        <li><a href="decisions.html">Decisions</a></li>
+        <li><a href="laws.html">Laws</a></li>
+        <li><a href="ethics.html">Ethics</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <p class="disclaimer">This site is coursework. ATOM Consulting Services is a fictitious company created for a class assignment. The content does not represent a real consulting firm, and nothing on this site is professional advice.</p>
+    </footer>
+  </div>
+</body>
+</html>
